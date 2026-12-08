@@ -696,6 +696,13 @@
     "91407fd0": { "sig": "yv(40,4051,INPUT)", "nClass": "Yl", "sts": 20793, "aliases": ["044b8f9f"] },
     "e3aec53f": { "sig": "yv(40,4051,INPUT)", "nClass": "Yl", "sts": 20793 },
     "eee434ad": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794, "aliases": ["2b8b6d02"] },
-    "11d0f1cd": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 }
+    "11d0f1cd": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 },
+    "c4d36791": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 },
+    "2555525c": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 },
+    "98ec7f09": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 },
+    "b1b8fc03": { "sig": "xh(8,7473,INPUT)", "nClass": "Ll", "sts": 20794, "aliases": ["6d022bd7"] },
+    "74fd5f76": { "sig": "Ae(17,8744,INPUT)", "nClass": "op", "sts": 20795, "aliases": ["2fd30e69"] },
+    "cb1684f6": { "sig": "Ae(17,8744,INPUT)", "nClass": "op", "sts": 20795, "aliases": ["16a8b49f"] },
+    "4f2275d1": { "sig": "Ae(17,8744,INPUT)", "nClass": "op", "sts": 20795, "aliases": ["d158f5dd"] }
   }
 }
