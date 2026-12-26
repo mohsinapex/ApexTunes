@@ -1,5 +1,10 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F47B65&height=220&section=header&text=ApexTunes&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Every%20song.%20No%20ads.&descAlignY=60&descSize=22" width="100%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F47B65&center=true&vCenter=true&width=600&lines=Official+ApexTunes+Website;Open-Source+Music+Experience;Built+for+Music+Lovers;Discover.+Listen.+Enjoy.)](https://github.com/mohsinapex)
+<div align="center">
+
 <img src="https://github.com/mohsinapex/ApexTunes/blob/main/new_icon.png" alt="ApexTunes app icon" width="200" />
 
 # ApexTunes
