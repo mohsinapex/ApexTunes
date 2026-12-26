@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F47B65&center=true&vCenter=true&width=600&lines=Official+ApexTunes+Website;Open-Source+Music+Experience;Built+for+Music+Lovers;Discover.+Listen.+Enjoy.)](https://github.com/mohsinapex)
 <div align="center">
 
-### YouTube Music client for Android - Ad-free - Offline listening - Background playback
+#### YouTube Music client for Android - Ad-free - Offline listening - Background playback
 
 <br/>
 
@@ -22,6 +22,7 @@
 [**Download**](#download-now) · [**Features**](#features) · [**Translate**](#translations) · [**FAQ**](#faq) · [**Support**](#support-the-project)
 
 </div>
+
 ## 📷 App Screenshots
 
 <div align="center">
