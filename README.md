@@ -5,9 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F47B65&center=true&vCenter=true&width=600&lines=Official+ApexTunes+Website;Open-Source+Music+Experience;Built+for+Music+Lovers;Discover.+Listen.+Enjoy.)](https://github.com/mohsinapex)
 <div align="center">
 
-<img src="https://github.com/mohsinapex/ApexTunes/blob/main/new_icon.png" alt="ApexTunes app icon" width="200" />
-
-# ApexTunes
+<img src="https://github.com/mohsinapex/ApexTunes/blob/main/new_icon.png" alt="ApexTunes app icon" width="50" />
 
 ### YouTube Music client for Android - Ad-free - Offline listening - Background playback
 
@@ -26,7 +24,29 @@
 [**Download**](#download-now) · [**Features**](#features) · [**Translate**](#translations) · [**FAQ**](#faq) · [**Support**](#support-the-project)
 
 </div>
+## 📸 App Screenshots
 
+<div align="center">
+
+### 🎵 Discover & Play
+
+<img src="assets/01-trending.png" width="32%">
+<img src="assets/02-home.png" width="32%">
+<img src="assets/03-player.png" width="32%">
+
+### 🎤 Music Experience
+
+<img src="assets/04-lyrics.png" width="32%">
+<img src="assets/05-library.png" width="32%">
+<img src="assets/06-downloads.png" width="32%">
+
+### ✨ More Features
+
+<img src="assets/07-together.png" width="32%">
+<img src="assets/08-appearance.png" width="32%">
+<img src="assets/09-search.png" width="32%">
+
+</div>
 
 > [!WARNING]
 > # PRODUCTION PHASE
