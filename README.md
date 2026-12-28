@@ -47,6 +47,8 @@
 
 </div>
 
+---
+
 > [!WARNING]
 > # PRODUCTION PHASE
 > The app is **NOT** dead, please stay tuned for updates on our whatsapp channel (found above). Must report any bugs or crashes you faced in the app, this helps us to improve ApexTunes Music Application.
