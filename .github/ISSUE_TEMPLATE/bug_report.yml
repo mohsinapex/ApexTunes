@@ -121,9 +121,9 @@ body:
   - type: input
     id: app-version
     attributes:
-      label: MohsinApex-Music version
+      label: ApexTunes version
       description: |
-        You can find your MohsinApex-Music version in **Settings**.
+        You can find your ApexTunes version in **Settings**.
       placeholder: |
         Example: "13.1.1"
     validations:
